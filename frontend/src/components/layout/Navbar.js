@@ -209,7 +209,7 @@ const Navbar = () => {
                 </Link>
                 <Link
                   to="/register"
-                  className="bg-white text-primary-700 hover:bg-gray-100 px-3 py-2 rounded-md text-base font-medium"
+                  className="bg-white text-primary-700 hover:bg-gray-200 px-3 py-2 rounded-md text-base font-medium"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Register
